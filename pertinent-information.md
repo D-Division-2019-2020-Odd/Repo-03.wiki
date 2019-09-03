@@ -10,3 +10,5 @@ so our purpose of automatic white board cleaner is to save the time and clean th
 
 
 # ABSTRACT
+
+Automatically whiteboard cleaner is used to reduce human effort.As of in many education system the students are said to clean or either the sir/teacher is involved in doing this work.So above design of machine.The above machine has many different ways of working.It works on many ways like manual handling,IR REMOTE,automatic by sensor   
