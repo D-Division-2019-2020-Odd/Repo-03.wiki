@@ -7,3 +7,6 @@ In today's generation the time is very crucial,so all are searching for shortcut
 so our purpose of automatic white board cleaner is to save the time and clean the board with pressing  just a button,which will clean the board as quick as possible.
 
 ![BLOCK DIAGRAM](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/awbc1.jpg)
+
+
+# ABSTRACT
