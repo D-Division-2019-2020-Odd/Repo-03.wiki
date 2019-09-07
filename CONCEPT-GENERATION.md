@@ -8,6 +8,8 @@
 |DUSTER|INKED DUSTER|
 |TYPED BOARD|
 
+BLACK BOX MODEL
+![BLACK BOX](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(2).png)
 
 
 
