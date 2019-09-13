@@ -34,6 +34,10 @@ LIST OF FUNCTIONS
 9. PROCESS OF COMPLETION
 
 
+## FUNCTION TREE
+![FUNCTION TREE](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(8).png)
+
+
 
 
 
