@@ -15,4 +15,4 @@
 
 
 
-![image 3](![image 2](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Model%20of%20white%20board%20cleaner.jpg))
+![image 3](![image 2](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Model%20of%20white%20board%20cleaner.jpg)
