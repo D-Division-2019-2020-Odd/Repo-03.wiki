@@ -12,7 +12,8 @@
 
 ## Motor
 ![motor](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(53).png)
-![motor](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(52).png)
+
 
 ## Assembly
+
 
