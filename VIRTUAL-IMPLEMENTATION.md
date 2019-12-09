@@ -17,4 +17,7 @@
 ## Assembly
 ![assembly](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(52).png)
 
+## Flowchart
+![flowchart](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(60).png)
+
 
