@@ -1,2 +1,4 @@
-#board
+## Board
 ![whiteboard](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(58).png)
+
+## Cchannel
