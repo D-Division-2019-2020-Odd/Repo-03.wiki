@@ -9,10 +9,29 @@
 
 
 ### Subsystem interaction table
+
 |holding unit||Cleaning unit|Processing unit|
-||material|||
-||energy|||
-||spatial|||
-||data|||
-|||||
+|--|--|--|--|
+||material|yes|no|
+||energy|no|no|
+||spatial|yes|no|
+||data|no|yes|
+
+
+
+|Cleaning unit||holding unit|Processing unit|
+|--|--|--|--|
+||material|yes|no|
+||energy|no|no|
+||spatial|yes|no|
+||data|no|yes|
+
+
+|Processing unit||Cleaning unit|holding unit|
+|--|--|--|--|
+||material|no|no|
+||energy|yes|no|
+||spatial|yes|no|
+||data|yes|no|
+
 
