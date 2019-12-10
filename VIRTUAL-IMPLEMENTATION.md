@@ -36,6 +36,9 @@ The very important subsystem of our project is Cleaning Unit which cleans up the
 ## Simulink MOdel
 ![simulink model](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(59).png)
 
+## BILL OF MATERIAL OF SUBSYSTEM 3
+![BOM3](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(72).png)
+
 ## Circuit of our model
 ![CIRCUIT](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(68).png)
 
