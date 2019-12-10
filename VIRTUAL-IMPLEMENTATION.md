@@ -14,11 +14,12 @@
 ![motor](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(53).png)
 
 ## Subsystem 1--> holding unit
+The subsystem is an important in holding the board very tightly so that the motion of rack and pinion is not interrupted
 ![holding unit](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(61).png)
 
 
 ## Subsystem 2--> cleaning unit
-
+The very important subsystem of our project is Cleaning Unit which cleans up the board using pinion and the motion is limited by limit switch which are used at the corners of the board
 ![cleaning unit](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(62).png)
 
 ## Assembly
