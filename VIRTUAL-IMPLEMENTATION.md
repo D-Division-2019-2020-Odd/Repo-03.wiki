@@ -16,6 +16,8 @@
 ## Subsystem 1--> holding unit
 The subsystem is an important in holding the board very tightly so that the motion of rack and pinion is not interrupted
 ![holding unit](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(61).png)
+## BILL OF MATERIAL OF SUBSYSTEM 1
+![BOM1](https://github.com/D-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(70).png)
 
 
 ## Subsystem 2--> cleaning unit
